@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0-synthetic",
+  "data_notice": "100% synthetic manifest payload with placeholder URLs and IDs.",
+  "manifest_id": "manifest-2026-12-06-rev04",
+  "generated_at_utc": "2026-12-06T22:15:00Z",
+  "cache_policy": {
+    "edge_cache_level": "aggressive",
+    "browser_ttl_seconds": 14400,
+    "content_encoding": "br"
+  },
+  "active_dataset": {
+    "season_slug": "synthetic-season-2026",
+    "revision": 4,
+    "circuits_included": 7,
+    "finalist_series_count": 22,
+    "player_pool_size": 120,
+    "checksum_sha256_placeholder": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "artifacts": [
+    {
+      "key": "player_rankings_summary",
+      "format": "json",
+      "url": "https://example.invalid/datasets/synthetic-season-2026/rev04/player-rankings.json",
+      "record_count": 124,
+      "updated_at_utc": "2026-12-06T22:14:40Z"
+    },
+    {
+      "key": "team_elo_ledger",
+      "format": "json",
+      "url": "https://example.invalid/datasets/synthetic-season-2026/rev04/team-elo-ledger.json",
+      "record_count": 48,
+      "updated_at_utc": "2026-12-06T22:14:44Z"
+    },
+    {
+      "key": "consistency_matrix_snapshot",
+      "format": "json",
+      "url": "https://example.invalid/datasets/synthetic-season-2026/rev04/consistency-matrix.json",
+      "record_count": 124,
+      "updated_at_utc": "2026-12-06T22:14:52Z"
+    }
+  ],
+  "incremental_sync": {
+    "previous_revision": 3,
+    "changed_artifacts": [
+      "player_rankings_summary",
+      "consistency_matrix_snapshot"
+    ],
+    "unchanged_artifacts": [
+      "team_elo_ledger"
+    ]
+  }
+}
