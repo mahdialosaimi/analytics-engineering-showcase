@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0-synthetic",
+  "data_notice": "100% synthetic engagement and event schema for showcase purposes only.",
+  "series_id": "SYN-2026-FIN-002",
+  "map_name": "Sample Harbor District",
+  "game_mode": "Escort",
+  "integrity": {
+    "status": "complete",
+    "needs_manual_review": false,
+    "discontinuity_events": 0
+  },
+  "reconciliation_invariants": {
+    "death_checksum_exact": true,
+    "elimination_upper_bound_ok": true,
+    "mode_clock_consistent": true,
+    "engagement_count_within_band": true
+  },
+  "engagement": {
+    "engagement_id": "ENG-004",
+    "round_number": 1,
+    "start_sec": 214.5,
+    "end_sec": 238.2,
+    "duration_sec": 23.7,
+    "opening_pick": {
+      "team": "Team Alpha",
+      "victim_id": "SYN-D03",
+      "traded_within_window": false,
+      "timestamp_sec": 216.0
+    },
+    "events": [
+      {
+        "event_type": "elimination",
+        "timestamp_sec": 216.0,
+        "actor_id": "SYN-D01",
+        "target_id": "SYN-D03",
+        "source": "deterministic_ocr_and_hud"
+      },
+      {
+        "event_type": "ability_trigger",
+        "timestamp_sec": 221.4,
+        "actor_id": "SYN-T01",
+        "classification": "neutral_leveraged",
+        "audited_by_vlm": false
+      },
+      {
+        "event_type": "elimination",
+        "timestamp_sec": 227.8,
+        "actor_id": "SYN-T01",
+        "target_id": "SYN-S03",
+        "source": "deterministic_ocr_and_hud"
+      }
+    ],
+    "survivor_counts": {
+      "Team Alpha": 5,
+      "Team Beta": 3
+    },
+    "outcome": {
+      "combat_winner": "Team Alpha",
+      "objective_winner": "Team Alpha",
+      "efficiency_tag": "standard_win",
+      "is_multi_wave_ot": false
+    }
+  }
+}
