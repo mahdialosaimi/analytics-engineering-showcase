@@ -1,0 +1,46 @@
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+*.secret
+secrets.*
+credentials.*
+
+# Cloud / deployment metadata
+.dev.vars
+*.toml
+*.jsonc
+.cf-local/
+.deploy-cache/
+
+# Raw or non-synthetic datasets & media (keep whitelisted synthetic files)
+*.csv
+*.tsv
+*.ndjson
+*.parquet
+*.sqlite
+*.db
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.jpg
+*.jpeg
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
