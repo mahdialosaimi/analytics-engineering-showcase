@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="412" viewBox="0 0 1200 412" role="img" aria-label="EDGE-DELIVERED WEB ANALYTICS PLATFORM">
+  <defs>
+    <pattern id="grid-m02" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.03"/>
+    </pattern>
+    <radialGradient id="glow-m02" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#F04224" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F04224" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="411" rx="7" fill="#090909" stroke="#262626" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="410" rx="6.5" fill="url(#glow-m02)"/>
+  <rect x="1" y="1" width="1198" height="410" rx="6.5" fill="url(#grid-m02)"/>
+
+  <!-- Eyebrow + Title -->
+  <text x="32" y="34" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10" font-weight="800" letter-spacing="1.2" fill="#8E8E93">MODULE 02 · VERIFIED TOPOLOGY</text>
+  <text x="32" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F5F5F5">EDGE-DELIVERED WEB ANALYTICS PLATFORM</text>
+  <text x="32" y="79" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">1 Worker  ·  2 Zone Routes  ·  1 Pages SPA  ·  3 Object Storage Buckets  ·  Identifiers Redacted</text>
+
+  <!-- Status Pill (sharp 4px radius, dot indicator, uppercase tracked) -->
+  <rect x="1064" y="24" width="104" height="26" rx="4" fill="#1C1C1C" stroke="rgba(52, 211, 153, 0.40)" stroke-width="1"/>
+  <circle cx="1078" cy="37" r="3.5" fill="#34D399"/>
+  <text x="1088" y="40.5" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.9" fill="#34D399">PRODUCTION</text>
+
+  <!-- Hairline divider -->
+  <line x1="32" y1="94" x2="1168" y2="94" stroke="#262626" stroke-width="1"/>
+  <rect x="272" y="114" width="650" height="258" rx="6" fill="none" stroke="#262626" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <rect x="288" y="104" width="196" height="19" rx="3" fill="#1C1C1C" stroke="#262626" stroke-width="1"/>
+  <text x="386" y="116.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="8.8" font-weight="800" letter-spacing="0.9" fill="#FF5738">EDGE ZONE &amp; SECURITY</text>
+  <rect x="32" y="136" width="200" height="214" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <text x="48" y="158" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">CLIENT LAYER</text>
+  <circle cx="216" cy="154" r="3.2" fill="#52525B"/>
+  <text x="48" y="178" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">End-User Browsers</text>
+  <line x1="48" y1="188" x2="216" y2="188" stroke="#262626" stroke-width="1"/>
+  <text x="48" y="206" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">HTTP/3 (QUIC) enabled</text>
+  <text x="48" y="223" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Brotli compression on</text>
+  <text x="48" y="240" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">TLS 1.2+ · Strict SSL</text>
+  <text x="48" y="257" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Aggressive cache level</text>
+  <text x="48" y="274" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">4-hr browser TTL</text>
+  <text x="48" y="291" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Medium security level</text>
+  <rect x="292" y="132" width="276" height="112" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="292" y="133" width="3" height="110" rx="1.5" fill="#34D399"/>
+  <text x="308" y="154" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">TRAFFIC & WAF</text>
+  <circle cx="552" cy="150" r="3.2" fill="#34D399"/>
+  <text x="308" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Proxy & Rulesets</text>
+  <line x1="308" y1="184" x2="552" y2="184" stroke="#262626" stroke-width="1"/>
+  <text x="308" y="202" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Proxied A, AAAA & 3 CNAMEs</text>
+  <text x="308" y="219" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Managed DDoS L7 + Free WAF</text>
+  <text x="308" y="236" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">3 custom WAF (2 block, 1 skip)</text>
+  <rect x="292" y="256" width="276" height="100" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <text x="308" y="278" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">POLICY RULES</text>
+  <text x="308" y="298" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Cache & Redirects</text>
+  <line x1="308" y1="308" x2="552" y2="308" stroke="#262626" stroke-width="1"/>
+  <text x="308" y="326" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">1 rate-limiting block rule</text>
+  <text x="308" y="343" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">1 cache rule · 2 redirects</text>
+  <text x="308" y="360" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">1 config · Normalization on</text>
+  <rect x="612" y="132" width="288" height="112" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="612" y="133" width="3" height="110" rx="1.5" fill="#F04224"/>
+  <text x="628" y="154" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">EDGE COMPUTE</text>
+  <circle cx="884" cy="150" r="3.2" fill="#F04224"/>
+  <text x="628" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Serverless Worker</text>
+  <line x1="628" y1="184" x2="884" y2="184" stroke="#262626" stroke-width="1"/>
+  <text x="628" y="202" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">2 zone routes bound</text>
+  <text x="628" y="219" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">1 static assets binding</text>
+  <text x="628" y="236" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">2 object storage bindings</text>
+  <rect x="612" y="256" width="288" height="100" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="612" y="257" width="3" height="98" rx="1.5" fill="#34D399"/>
+  <text x="628" y="278" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">STATIC HOSTING</text>
+  <circle cx="884" cy="274" r="3.2" fill="#34D399"/>
+  <text x="628" y="298" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">SPA Build (Pages)</text>
+  <line x1="628" y1="308" x2="884" y2="308" stroke="#262626" stroke-width="1"/>
+  <text x="628" y="326" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Production dist output</text>
+  <text x="628" y="343" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Custom domain routed</text>
+  <text x="628" y="360" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">No DB / KV / Queue bindings</text>
+  <rect x="958" y="136" width="210" height="214" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="958" y="137" width="3" height="212" rx="1.5" fill="#34D399"/>
+  <text x="974" y="158" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">STORAGE LAYER</text>
+  <circle cx="1152" cy="154" r="3.2" fill="#34D399"/>
+  <text x="974" y="178" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Object Storage</text>
+  <line x1="974" y1="188" x2="1152" y2="188" stroke="#262626" stroke-width="1"/>
+  <text x="974" y="206" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">3 account-level buckets</text>
+  <text x="974" y="223" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">2 bound to edge Worker</text>
+  <text x="974" y="240" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Versioned manifests</text>
+  <text x="974" y="257" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Incremental JSON sync</text>
+  <text x="974" y="274" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Decoupled from UI</text>
+  <text x="974" y="291" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Read-optimized layer</text>
+  <line x1="232" y1="188" x2="286.0" y2="188.0" stroke="#F04224" stroke-width="1.4"/>
+  <polygon points="292,188 286.0,191.5 286.0,184.5" fill="#F04224"/>
+  <text x="262.0" y="181.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="0.5" fill="#8E8E93">TLS</text>
+  <line x1="232" y1="306" x2="286.0" y2="306.0" stroke="#52525B" stroke-width="1.4"/>
+  <polygon points="292,306 286.0,309.5 286.0,302.5" fill="#52525B"/>
+  <text x="262.0" y="299.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="0.5" fill="#8E8E93">CACHE</text>
+  <line x1="568" y1="188" x2="606.0" y2="188.0" stroke="#F04224" stroke-width="1.4"/>
+  <polygon points="612,188 606.0,191.5 606.0,184.5" fill="#F04224"/>
+  <text x="590.0" y="181.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="0.5" fill="#8E8E93">ROUTE</text>
+  <line x1="568" y1="306" x2="606.0" y2="306.0" stroke="#34D399" stroke-width="1.4"/>
+  <polygon points="612,306 606.0,309.5 606.0,302.5" fill="#34D399"/>
+  <text x="590.0" y="299.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="0.5" fill="#8E8E93">SPA</text>
+  <line x1="900" y1="188" x2="952.0" y2="188.0" stroke="#34D399" stroke-width="1.4"/>
+  <polygon points="958,188 952.0,191.5 952.0,184.5" fill="#34D399"/>
+  <text x="929.0" y="181.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="0.5" fill="#8E8E93">BIND</text>
+  <text x="32" y="394" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9.5" font-weight="600" fill="#8E8E93">Verified present only · Not provisioned: SQL DB (0), KV (0), Queues (0), bot-challenge widget (0), Early Hints (off), Worker observability (off).</text>
+</svg>
