@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Analytics Engineering Showcase">
+  <defs>
+    <pattern id="grid-banner" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.03"/>
+    </pattern>
+    <radialGradient id="glow-banner" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#F04224" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F04224" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="7" fill="#090909" stroke="#262626" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="308" rx="6.5" fill="url(#glow-banner)"/>
+  <rect x="1" y="1" width="1198" height="308" rx="6.5" fill="url(#grid-banner)"/>
+
+  <!-- Top Row: Owner + Status Pill -->
+  <text x="48" y="48" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="800" letter-spacing="0.6" fill="#F5F5F5">MAHDI ALOSAIMI</text>
+  <text x="196" y="48" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="600" fill="#52525B">·</text>
+  <text x="212" y="48" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="600" fill="#8E8E93">Riyadh, Saudi Arabia</text>
+  <text x="348" y="48" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="600" fill="#52525B">·</text>
+  <text x="364" y="48" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="600" fill="#8E8E93">MIS Graduate</text>
+
+  <rect x="974" y="28" width="178" height="28" rx="4" fill="#1C1C1C" stroke="rgba(240, 66, 36, 0.45)" stroke-width="1"/>
+  <circle cx="990" cy="42" r="3.8" fill="#F04224"/>
+  <text x="1002" y="45.5" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.0" fill="#FF5738">SHOWCASE ONLY</text>
+
+  <!-- Center Hero Block -->
+  <text x="48" y="122" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="44" font-weight="900" letter-spacing="-1.0" fill="#F5F5F5">ANALYTICS &amp; SYSTEMS ENGINEERING</text>
+  <text x="48" y="156" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="600" fill="#A1A1AA">Data Analyst<tspan fill="#52525B">  ·  </tspan>BI &amp; Reporting<tspan fill="#52525B">  ·  </tspan>Rating Systems<tspan fill="#52525B">  ·  </tspan>Edge Delivery<tspan fill="#52525B">  ·  </tspan>Video Extraction</text>
+
+  <!-- Bottom 3-Card Structural Strip (exact opengraph-image layout) -->
+  <rect x="48" y="196" width="352" height="78" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="48" y="197" width="3" height="76" rx="1.5" fill="#34D399"/>
+  <text x="68" y="221" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10" font-weight="800" letter-spacing="1.0" fill="#8E8E93">01 · RATING ENGINE</text>
+  <circle cx="382" cy="217" r="3.2" fill="#34D399"/>
+  <text x="68" y="247" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">7 Circuits · 120+ Player Pool</text>
+  <text x="68" y="264" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.5" font-weight="500" fill="#8E8E93">Production · 1.00 Lobby-Normalized Scale</text>
+
+  <rect x="424" y="196" width="352" height="78" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="424" y="197" width="3" height="76" rx="1.5" fill="#34D399"/>
+  <text x="444" y="221" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10" font-weight="800" letter-spacing="1.0" fill="#8E8E93">02 · EDGE DELIVERY</text>
+  <circle cx="758" cy="217" r="3.2" fill="#34D399"/>
+  <text x="444" y="247" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Workers · Storage · Edge WAF</text>
+  <text x="444" y="264" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.5" font-weight="500" fill="#8E8E93">Production · HTTP/3 · Brotli · Strict TLS</text>
+
+  <rect x="800" y="196" width="352" height="78" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="800" y="197" width="3" height="76" rx="1.5" fill="#F04224"/>
+  <text x="820" y="221" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10" font-weight="800" letter-spacing="1.0" fill="#8E8E93">03 · VIDEO PIPELINE</text>
+  <circle cx="1134" cy="217" r="3.2" fill="#F04224"/>
+  <text x="820" y="247" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">74 Maps · 0.9943 Event F1</text>
+  <text x="820" y="264" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.5" font-weight="500" fill="#8E8E93">In Development · 10.1×–15.1× Realtime</text>
+</svg>
