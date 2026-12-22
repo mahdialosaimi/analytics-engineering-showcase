@@ -1,0 +1,29 @@
+Copyright (c) 2026 Mahdi Alosaimi. All rights reserved.
+
+PROPRIETARY AND CLOSED-SOURCE SHOWCASE NOTICE
+
+This repository ("analytics-engineering-showcase") is published solely as a
+technical portfolio and architectural showcase for hiring managers, data
+analytics leads, and engineering reviewers.
+
+No license or permission is granted—expressly, by implication, or otherwise—
+to copy, modify, redistribute, sublicense, sell, reverse-engineer, scrape, or
+create derivative works from any content, diagram, schema, benchmark report,
+documentation, or generated visual asset contained in this repository without
+the prior written consent of the copyright holder.
+
+All underlying production source code, ingestion utilities, rating engine
+coefficients, statistical weights, calibration parameters, extraction rules,
+deployment configurations, and non-synthetic datasets referenced in these
+documents remain strictly proprietary and closed source and are NOT included
+in this repository.
+
+All data schemas, sample JSON payloads, player/team identifiers, and chart
+illustrations marked as synthetic contain entirely fictitious placeholder data
+created solely to demonstrate structural design.
+
+For authorized inquiries or technical review requests:
+  Mahdi Alosaimi
+  Riyadh, Saudi Arabia
+  Email: mahdialosaimi0@gmail.com
+  LinkedIn: https://linkedin.com/in/mahdi-alosaimi
