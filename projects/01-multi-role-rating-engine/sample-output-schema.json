@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0-synthetic",
+  "data_notice": "100% synthetic placeholder data for architectural showcase only.",
+  "series_id": "SYN-2026-FIN-001",
+  "circuit": "Global Finals (Synthetic)",
+  "match_stage": "Playoff Semifinal",
+  "match_date": "2026-12-01",
+  "map": {
+    "map_name": "Sample Arena North",
+    "mode": "Control",
+    "duration_seconds": 642,
+    "winner": "Team Alpha"
+  },
+  "teams": [
+    {
+      "team_name": "Team Alpha",
+      "map_result": "win",
+      "target_threshold": 1.10,
+      "pre_match_elo": 1618.4,
+      "post_match_elo": 1629.1,
+      "players": [
+        {
+          "player_id": "SYN-T01",
+          "core_role": "Tank",
+          "inferred_archetype": "Tank_Archetype_A",
+          "raw_rating": 1.14,
+          "adjusted_rating": 1.18,
+          "meets_consistency_target": true,
+          "imputation_applied": false,
+          "qc_status": "verified"
+        },
+        {
+          "player_id": "SYN-D01",
+          "core_role": "Damage",
+          "inferred_archetype": "Damage_Archetype_B",
+          "raw_rating": 1.21,
+          "adjusted_rating": 1.24,
+          "meets_consistency_target": true,
+          "imputation_applied": false,
+          "qc_status": "verified"
+        },
+        {
+          "player_id": "SYN-D02",
+          "core_role": "Damage",
+          "inferred_archetype": "Damage_Archetype_A",
+          "raw_rating": 1.07,
+          "adjusted_rating": 1.09,
+          "meets_consistency_target": false,
+          "imputation_applied": false,
+          "qc_status": "verified"
+        },
+        {
+          "player_id": "SYN-S01",
+          "core_role": "Support",
+          "inferred_archetype": "Support_Archetype_A",
+          "raw_rating": 1.12,
+          "adjusted_rating": 1.15,
+          "meets_consistency_target": true,
+          "imputation_applied": false,
+          "qc_status": "verified"
+        },
+        {
+          "player_id": "SYN-S02",
+          "core_role": "Support",
+          "inferred_archetype": "Support_Archetype_C",
+          "raw_rating": 1.02,
+          "adjusted_rating": 1.04,
+          "meets_consistency_target": false,
+          "imputation_applied": false,
+          "qc_status": "verified"
+        }
+      ]
+    },
+    {
+      "team_name": "Team Beta",
+      "map_result": "loss",
+      "target_threshold": 0.90,
+      "pre_match_elo": 1594.2,
+      "post_match_elo": 1583.5,
+      "players": [
+        {
+          "player_id": "SYN-T02",
+          "core_role": "Tank",
+          "inferred_archetype": "Tank_Archetype_B",
+          "raw_rating": 0.93,
+          "adjusted_rating": 0.95,
+          "meets_consistency_target": true,
+          "imputation_applied": false,
+          "qc_status": "verified"
+        },
+        {
+          "player_id": "SYN-D03",
+          "core_role": "Damage",
+          "inferred_archetype": "Damage_Archetype_B",
+          "raw_rating": 1.08,
+          "adjusted_rating": 1.10,
+          "meets_consistency_target": true,
+          "imputation_applied": false,
+          "qc_status": "verified"
+        },
+        {
+          "player_id": "SYN-D04",
+          "core_role": "Damage",
+          "inferred_archetype": "Damage_Archetype_C",
+          "raw_rating": 0.84,
+          "adjusted_rating": 0.85,
+          "meets_consistency_target": false,
+          "imputation_applied": true,
+          "qc_status": "dual_anchor_imputed"
+        },
+        {
+          "player_id": "SYN-S03",
+          "core_role": "Support",
+          "inferred_archetype": "Support_Archetype_B",
+          "raw_rating": 0.96,
+          "adjusted_rating": 0.98,
+          "meets_consistency_target": true,
+          "imputation_applied": false,
+          "qc_status": "verified"
+        },
+        {
+          "player_id": "SYN-S04",
+          "core_role": "Support",
+          "inferred_archetype": "Support_Archetype_A",
+          "raw_rating": 0.88,
+          "adjusted_rating": 0.89,
+          "meets_consistency_target": false,
+          "imputation_applied": false,
+          "qc_status": "verified"
+        }
+      ]
+    }
+  ],
+  "validation_checks": {
+    "composition_valid": true,
+    "lobby_mean_raw_rating": 1.03,
+    "duplicate_players_detected": 0,
+    "bound_violations_detected": 0,
+    "imputation_count": 1
+  }
+}
