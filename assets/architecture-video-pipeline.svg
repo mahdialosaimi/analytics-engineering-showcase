@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="444" viewBox="0 0 1200 444" role="img" aria-label="AUTOMATED VIDEO EVENT EXTRACTION">
+  <defs>
+    <pattern id="grid-m03" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.03"/>
+    </pattern>
+    <radialGradient id="glow-m03" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#F04224" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F04224" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="443" rx="7" fill="#090909" stroke="#262626" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="442" rx="6.5" fill="url(#glow-m03)"/>
+  <rect x="1" y="1" width="1198" height="442" rx="6.5" fill="url(#grid-m03)"/>
+
+  <!-- Eyebrow + Title -->
+  <text x="32" y="34" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10" font-weight="800" letter-spacing="1.2" fill="#8E8E93">MODULE 03 · MULTI-PASS PIPELINE</text>
+  <text x="32" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F5F5F5">AUTOMATED VIDEO EVENT EXTRACTION</text>
+  <text x="32" y="79" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">74 Maps  ·  1,120 Engagements  ·  5,113 Events  ·  2,668 Ability Triggers  ·  8 GB VRAM Budget</text>
+
+  <!-- Status Pill (sharp 4px radius, dot indicator, uppercase tracked) -->
+  <rect x="1036" y="24" width="132" height="26" rx="4" fill="#1C1C1C" stroke="rgba(240, 66, 36, 0.45)" stroke-width="1"/>
+  <circle cx="1050" cy="37" r="3.5" fill="#F04224"/>
+  <text x="1060" y="40.5" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.9" fill="#FF5738">IN DEVELOPMENT</text>
+
+  <!-- Hairline divider -->
+  <line x1="32" y1="94" x2="1168" y2="94" stroke="#262626" stroke-width="1"/>
+  <rect x="32" y="118" width="248" height="128" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <text x="48" y="140" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">INGESTION</text>
+  <circle cx="264" cy="136" r="3.2" fill="#52525B"/>
+  <text x="48" y="160" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Zero-Download Stream</text>
+  <line x1="48" y1="170" x2="264" y2="170" stroke="#262626" stroke-width="1"/>
+  <text x="48" y="188" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Fragment-level streaming</text>
+  <text x="48" y="205" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Keep-alive + prefetch</text>
+  <text x="48" y="222" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">RAM LRU fragment cache</text>
+  <text x="48" y="239" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Stall-recovery watchdog</text>
+  <rect x="316" y="118" width="254" height="128" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <text x="332" y="140" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">PASS 0 · CPU</text>
+  <circle cx="554" cy="136" r="3.2" fill="#52525B"/>
+  <text x="332" y="160" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Segment Scanner</text>
+  <line x1="332" y1="170" x2="554" y2="170" stroke="#262626" stroke-width="1"/>
+  <text x="332" y="188" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Low-res keyframe sampling</text>
+  <text x="332" y="205" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Broadcast HUD detection</text>
+  <text x="332" y="222" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Filters replays/highlights</text>
+  <text x="332" y="239" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Live progress tracking</text>
+  <rect x="606" y="118" width="288" height="128" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="606" y="119" width="3" height="126" rx="1.5" fill="#F04224"/>
+  <text x="622" y="140" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">PASS 1 · GPU</text>
+  <circle cx="878" cy="136" r="3.2" fill="#F04224"/>
+  <text x="622" y="160" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Deterministic Extract</text>
+  <line x1="622" y1="170" x2="878" y2="170" stroke="#262626" stroke-width="1"/>
+  <text x="622" y="188" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">OpenCV + hybrid OCR</text>
+  <text x="622" y="205" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">HUD, kill feed & ability %</text>
+  <text x="622" y="222" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Mode-aware clocks & obj.</text>
+  <text x="622" y="239" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">1–2 FPS + boundary probes</text>
+  <rect x="930" y="118" width="238" height="128" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="930" y="119" width="3" height="126" rx="1.5" fill="#34D399"/>
+  <text x="946" y="140" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">VRAM GATE</text>
+  <circle cx="1152" cy="136" r="3.2" fill="#34D399"/>
+  <text x="946" y="160" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Memory Release</text>
+  <line x1="946" y1="170" x2="1152" y2="170" stroke="#262626" stroke-width="1"/>
+  <text x="946" y="188" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Explicit OCR teardown</text>
+  <text x="946" y="205" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Garbage collection barrier</text>
+  <text x="946" y="222" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">0 MB VRAM held on exit</text>
+  <text x="946" y="239" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Fits 8 GB consumer GPU</text>
+  <rect x="32" y="284" width="248" height="114" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="32" y="285" width="3" height="112" rx="1.5" fill="#FB7185"/>
+  <text x="48" y="306" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">FALLBACK</text>
+  <circle cx="264" cy="302" r="3.2" fill="#FB7185"/>
+  <text x="48" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Manual Review Queue</text>
+  <line x1="48" y1="336" x2="264" y2="336" stroke="#262626" stroke-width="1"/>
+  <text x="48" y="354" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Unresolved edge cases</text>
+  <text x="48" y="371" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">0 unresolved in 74 maps</text>
+  <text x="48" y="388" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Cropped evidence saved</text>
+  <rect x="316" y="284" width="278" height="114" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="316" y="285" width="3" height="112" rx="1.5" fill="#F04224"/>
+  <text x="332" y="306" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">PASS 2 · OPTIONAL</text>
+  <circle cx="578" cy="302" r="3.2" fill="#F04224"/>
+  <text x="332" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Selective VLM Audit</text>
+  <line x1="332" y1="336" x2="578" y2="336" stroke="#262626" stroke-width="1"/>
+  <text x="332" y="354" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Flagged anomalies only</text>
+  <text x="332" y="371" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Cropped frames (no VOD)</text>
+  <text x="332" y="388" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Constrained Pydantic</text>
+  <rect x="630" y="284" width="264" height="114" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="630" y="285" width="3" height="112" rx="1.5" fill="#34D399"/>
+  <text x="646" y="306" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">COMMIT</text>
+  <circle cx="878" cy="302" r="3.2" fill="#34D399"/>
+  <text x="646" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">Atomic JSON / NDJSON</text>
+  <line x1="646" y1="336" x2="878" y2="336" stroke="#262626" stroke-width="1"/>
+  <text x="646" y="354" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Temp write → atomic swap</text>
+  <text x="646" y="371" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Per-map structured JSON</text>
+  <text x="646" y="388" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Aggregated event ledger</text>
+  <rect x="930" y="284" width="238" height="114" rx="6" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="930" y="285" width="3" height="112" rx="1.5" fill="#34D399"/>
+  <text x="946" y="306" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="800" letter-spacing="0.9" fill="#8E8E93">RECONCILE</text>
+  <circle cx="1152" cy="302" r="3.2" fill="#34D399"/>
+  <text x="946" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="-0.2" fill="#F5F5F5">4 Hard Invariants</text>
+  <line x1="946" y1="336" x2="1152" y2="336" stroke="#262626" stroke-width="1"/>
+  <text x="946" y="354" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Exact death checksum</text>
+  <text x="946" y="371" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Elimination upper bound</text>
+  <text x="946" y="388" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="500" fill="#A1A1AA">Clock & fight sanity</text>
+  <line x1="280" y1="182" x2="310.0" y2="182.0" stroke="#52525B" stroke-width="1.4"/>
+  <polygon points="316,182 310.0,185.5 310.0,178.5" fill="#52525B"/>
+  <line x1="570" y1="182" x2="600.0" y2="182.0" stroke="#F04224" stroke-width="1.4"/>
+  <polygon points="606,182 600.0,185.5 600.0,178.5" fill="#F04224"/>
+  <line x1="894" y1="182" x2="924.0" y2="182.0" stroke="#34D399" stroke-width="1.4"/>
+  <polygon points="930,182 924.0,185.5 924.0,178.5" fill="#34D399"/>
+  <path d="M 1049 246 L 1049 266 L 455 266 L 455 284" fill="none" stroke="#34D399" stroke-width="1.4"/>
+  <polygon points="455,284 451.5,278 458.5,278" fill="#34D399"/>
+  <text x="752" y="261" text-anchor="middle" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#8E8E93">ISSUES &gt; 0 · SEQUENTIAL GPU HANDOFF</text>
+  <line x1="316" y1="341" x2="286.0" y2="341.0" stroke="#FB7185" stroke-width="1.4"/>
+  <polygon points="280,341 286.0,337.5 286.0,344.5" fill="#FB7185"/>
+  <text x="298.0" y="334.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="0.5" fill="#8E8E93">EDGE</text>
+  <line x1="594" y1="341" x2="624.0" y2="341.0" stroke="#34D399" stroke-width="1.4"/>
+  <polygon points="630,341 624.0,344.5 624.0,337.5" fill="#34D399"/>
+  <text x="612.0" y="334.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="0.5" fill="#8E8E93">VALID</text>
+  <line x1="894" y1="341" x2="924.0" y2="341.0" stroke="#34D399" stroke-width="1.4"/>
+  <polygon points="930,341 924.0,344.5 924.0,337.5" fill="#34D399"/>
+  <text x="32" y="424" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="9.5" font-weight="600" fill="#8E8E93">Throughput: 10.1×–15.1× realtime (40–65 s per 10-min 720p30 map on 8 GB VRAM) · Pixel ROI coordinates &amp; internal prompts excluded.</text>
+</svg>
