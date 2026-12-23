@@ -37,6 +37,6 @@ Closed source. Visual walkthroughs, sample schemas, and verified counts only. Pr
 ## Technical stack
 
 - **Data:** Python (`pandas`, `numpy`), vectorized scoring, Elo adjustment, dual-anchor imputation, CSV/JSON/NDJSON
-- **QA & tooling:** CustomTkinter, Pydantic, `pytest` (42/42 passing regression suite; 49/49 logic-audit prior run)
+- **QA & tooling:** CustomTkinter, Pydantic, `pytest` (61/61 passing suite in 5.49 s)
 - **Vision & AI:** OpenCV, GPU OCR (TensorRT FP16/FP32 with CUDA/CPU fallback), selective Vision-LLM audit inside 8 GB VRAM
 - **Web delivery:** Cloudflare proxied DNS, Workers (1), Pages (1), object storage (3 buckets), WAF, rate limiting, HTTP/3, Brotli
