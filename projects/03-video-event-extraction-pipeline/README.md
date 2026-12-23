@@ -29,7 +29,7 @@ Post-match scoreboards show totals only. They do not show who struck first, when
 | Ultimate-trigger F1 (10-map holdout) | 0.9943 (zero false positives) |
 | Death alignment (10-map holdout) | 704 / 704 (100.0%) death conservation (696 / 704 within 2.5 s) |
 | Fight grouping (10-map holdout) | 0.9831 Micro B3 F1, 0.9858 Macro B3 F1, 119 / 141 (84.4%) exact fights, 0 survivor violations |
-| Speed | 10.1x to 15.1x realtime (40 to 65 s per 10-min map on one 8 GB VRAM GPU) |
+| Speed | 13.4x to 19.4x realtime (~31 to 45 s per 10-min map on one 8 GB VRAM GPU; 72-map rerun in 74.9 min) |
 | Automated tests | 61 / 61 passing (`pytest`, 5.49 s across scoreboard, Pass-1, Tier 4, and logic-audit suites) |
 
 ## Example analytical outputs
